@@ -34,3 +34,22 @@ I'm passionate about technology, problem-solving, software development, and Arti
 ---
 
 ⭐ Thanks for visiting my profile!
+
+## 💻 Languages and Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=cpp,python,html,css,javascript,git,github,vscode" />
+</p>
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Gulammustafa714&show_icons=true&theme=tokyonight" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gulammustafa714&layout=compact&theme=tokyonight" height="170" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Gulammustafa714&theme=tokyonight" />
+</p>
